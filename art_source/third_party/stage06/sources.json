@@ -1,0 +1,162 @@
+[
+  {
+    "path": "cotton_jersey/nor_gl.jpg",
+    "sha256": "ce2ff297a75638492fb46dae98e628e41e08f604634d04301184751695843b71",
+    "size": 3302722,
+    "source": "https://polyhaven.com/a/cotton_jersey",
+    "license": "CC0-1.0",
+    "url": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/2k/cotton_jersey/cotton_jersey_nor_gl_2k.jpg"
+  },
+  {
+    "path": "cotton_jersey/Diffuse.jpg",
+    "sha256": "ddaedb1e9d7d903eac532f7f8722fbb397a9efb0da82801b97002bada416d2d0",
+    "size": 3009673,
+    "source": "https://polyhaven.com/a/cotton_jersey",
+    "license": "CC0-1.0",
+    "url": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/2k/cotton_jersey/cotton_jersey_diff_2k.jpg"
+  },
+  {
+    "path": "cotton_jersey/AO.jpg",
+    "sha256": "b83d61f25ceb40cb9ee7a4246b5cead2197177f5819fc8512b9a08b9bc8ec437",
+    "size": 3084210,
+    "source": "https://polyhaven.com/a/cotton_jersey",
+    "license": "CC0-1.0",
+    "url": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/2k/cotton_jersey/cotton_jersey_ao_2k.jpg"
+  },
+  {
+    "path": "cotton_jersey/Rough.jpg",
+    "sha256": "46cb4da6f20afe9f244bf8aa6338f49266edda9177ac6807d6e2d780d7de4432",
+    "size": 4038839,
+    "source": "https://polyhaven.com/a/cotton_jersey",
+    "license": "CC0-1.0",
+    "url": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/2k/cotton_jersey/cotton_jersey_rough_2k.jpg"
+  },
+  {
+    "path": "polar_fleece/nor_gl.jpg",
+    "sha256": "aee6e85d96ec4505a5f69e91898e6f45af8f184ea0d9b03e6d21b0be0ed74229",
+    "size": 2013453,
+    "source": "https://polyhaven.com/a/polar_fleece",
+    "license": "CC0-1.0",
+    "url": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/2k/polar_fleece/polar_fleece_nor_gl_2k.jpg"
+  },
+  {
+    "path": "polar_fleece/Diffuse.jpg",
+    "sha256": "f438e737c6d626408089644e31f3552e4a2006249bfa80e63edfd557ae6b2835",
+    "size": 2616215,
+    "source": "https://polyhaven.com/a/polar_fleece",
+    "license": "CC0-1.0",
+    "url": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/2k/polar_fleece/polar_fleece_diff_2k.jpg"
+  },
+  {
+    "path": "polar_fleece/AO.jpg",
+    "sha256": "f1f56edcee59e1f1aca6761aad72eef425f0e2af95f117c313501bfd63bfb571",
+    "size": 1354612,
+    "source": "https://polyhaven.com/a/polar_fleece",
+    "license": "CC0-1.0",
+    "url": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/2k/polar_fleece/polar_fleece_ao_2k.jpg"
+  },
+  {
+    "path": "polar_fleece/Rough.jpg",
+    "sha256": "11ecdd16d11d995bb272f5e9110dbd60e55dfc04a4b0c88dae992f8f2371589d",
+    "size": 3938167,
+    "source": "https://polyhaven.com/a/polar_fleece",
+    "license": "CC0-1.0",
+    "url": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/2k/polar_fleece/polar_fleece_rough_2k.jpg"
+  },
+  {
+    "path": "terlenka/nor_gl.jpg",
+    "sha256": "7fd916e6d897dfe003dac3400c81dd919e11e3441558bac04c26e07be380e6a0",
+    "size": 4113359,
+    "source": "https://polyhaven.com/a/terlenka",
+    "license": "CC0-1.0",
+    "url": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/2k/terlenka/terlenka_nor_gl_2k.jpg"
+  },
+  {
+    "path": "terlenka/Diffuse.jpg",
+    "sha256": "9528ce33df474c01f938b3afafe895b79a7b66f5706e4c735e8362e61b5bfb84",
+    "size": 3431365,
+    "source": "https://polyhaven.com/a/terlenka",
+    "license": "CC0-1.0",
+    "url": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/2k/terlenka/terlenka_diff_2k.jpg"
+  },
+  {
+    "path": "terlenka/AO.jpg",
+    "sha256": "4b516a2da3e2897399e244636eb8f1eb69d29e0a499d15890e7569861c644515",
+    "size": 3064184,
+    "source": "https://polyhaven.com/a/terlenka",
+    "license": "CC0-1.0",
+    "url": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/2k/terlenka/terlenka_ao_2k.jpg"
+  },
+  {
+    "path": "terlenka/Rough.jpg",
+    "sha256": "1184d1715c1d57dc3eb2550cbf6e42bac67ee6b7a271eb7b83874b011392c036",
+    "size": 4073321,
+    "source": "https://polyhaven.com/a/terlenka",
+    "license": "CC0-1.0",
+    "url": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/2k/terlenka/terlenka_rough_2k.jpg"
+  },
+  {
+    "path": "fabric_leather_01/nor_gl.jpg",
+    "sha256": "e4b6b2971ef0dfe999cc288db052011e76f7f5c18a17f7a9b7f8e45d77791959",
+    "size": 2764483,
+    "source": "https://polyhaven.com/a/fabric_leather_01",
+    "license": "CC0-1.0",
+    "url": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/2k/fabric_leather_01/fabric_leather_01_nor_gl_2k.jpg"
+  },
+  {
+    "path": "fabric_leather_01/Diffuse.jpg",
+    "sha256": "ca8123e6c031365fd782323bee05ce9da8bf05cc2ed57a83a66f0874923648d8",
+    "size": 2467670,
+    "source": "https://polyhaven.com/a/fabric_leather_01",
+    "license": "CC0-1.0",
+    "url": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/2k/fabric_leather_01/fabric_leather_01_diff_2k.jpg"
+  },
+  {
+    "path": "fabric_leather_01/AO.jpg",
+    "sha256": "f1f11d0840cda6438ea4021262d171e39a328bfbe17499295ccbe0929df3aa97",
+    "size": 2333298,
+    "source": "https://polyhaven.com/a/fabric_leather_01",
+    "license": "CC0-1.0",
+    "url": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/2k/fabric_leather_01/fabric_leather_01_ao_2k.jpg"
+  },
+  {
+    "path": "fabric_leather_01/Rough.jpg",
+    "sha256": "f3c5d08786ca78b984e4563d92e551b34a1d7f6845b1376da44694039aa62e3b",
+    "size": 2621259,
+    "source": "https://polyhaven.com/a/fabric_leather_01",
+    "license": "CC0-1.0",
+    "url": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/2k/fabric_leather_01/fabric_leather_01_rough_2k.jpg"
+  },
+  {
+    "path": "garden_gloves_01/garden_gloves_01_2k.blend",
+    "sha256": "1e94e2008b902fab24ea7fab8c9753249a1ec61165c0e2da3bdd2d3d04720cf9",
+    "size": 296048,
+    "source": "https://polyhaven.com/a/garden_gloves_01",
+    "license": "CC0-1.0",
+    "url": "https://dl.polyhaven.org/file/ph-assets/Models/blend/2k/garden_gloves_01/garden_gloves_01_2k.blend"
+  },
+  {
+    "path": "garden_gloves_01/textures/garden_gloves_01_rough_2k.exr",
+    "sha256": "ced4dd018bf725223f1df04db918425aa9e6c179d3dff7c0c3402f3af1273d81",
+    "size": 4033527,
+    "source": "https://polyhaven.com/a/garden_gloves_01",
+    "license": "CC0-1.0",
+    "url": "https://dl.polyhaven.org/file/ph-assets/Models/exr/2k/garden_gloves_01/garden_gloves_01_rough_2k.exr"
+  },
+  {
+    "path": "garden_gloves_01/textures/garden_gloves_01_diff_2k.jpg",
+    "sha256": "3a02f766184adab53d85117526ec99d5234a737f733324cf4f13f2e9f8bd1705",
+    "size": 3119430,
+    "source": "https://polyhaven.com/a/garden_gloves_01",
+    "license": "CC0-1.0",
+    "url": "https://dl.polyhaven.org/file/ph-assets/Models/jpg/2k/garden_gloves_01/garden_gloves_01_diff_2k.jpg"
+  },
+  {
+    "path": "garden_gloves_01/textures/garden_gloves_01_nor_gl_2k.exr",
+    "sha256": "196e9f6f2f6ebf48346dca92f568fca49190bd5ebc87b9a5f794aaa8754580e3",
+    "size": 9057432,
+    "source": "https://polyhaven.com/a/garden_gloves_01",
+    "license": "CC0-1.0",
+    "url": "https://dl.polyhaven.org/file/ph-assets/Models/exr/2k/garden_gloves_01/garden_gloves_01_nor_gl_2k.exr"
+  }
+]
